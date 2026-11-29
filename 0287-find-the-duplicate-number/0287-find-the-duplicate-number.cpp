@@ -2,16 +2,33 @@ class Solution {
 public:
     int findDuplicate(vector<int>& nums) {
         int n = nums.size();
-        sort(nums.begin(),nums.end());
 
-        for(int i = 0;i < n-1; i++)
+        int low = 1;
+        int high = n-1;
+
+        while(low < high)
         {
-            if(nums[i] == nums[i+1])
+            int mid = low + (high -low) / 2;
+
+            int count = 0;
+            for(int i = 0; i < n; i++)
             {
-                return nums[i];
+                if(nums[i] <= mid)
+                {
+                    count++;
+                }
+            }
+
+            if(count > mid)
+            {
+                high = mid;
+            }
+            else
+            {
+                low = mid+1;
             }
         }
 
-        return -1;
+        return low;
     }
 };
