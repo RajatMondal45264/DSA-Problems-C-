@@ -2,22 +2,16 @@ class Solution {
 public:
     int findDuplicate(vector<int>& nums) {
         int n = nums.size();
+        sort(nums.begin(),nums.end());
 
-        unordered_map<int,int>mp;
-        for(int i = 0; i < n; i++)
+        for(int i = 0;i < n-1; i++)
         {
-            mp[nums[i]]++;
-        }
-
-        int ans;
-        for(auto x : mp)
-        {
-            if(x.second >= 2)
+            if(nums[i] == nums[i+1])
             {
-                ans = x.first;
+                return nums[i];
             }
         }
 
-        return ans;
+        return -1;
     }
 };
