@@ -2,23 +2,24 @@ class Solution {
 public:
     int maxProfit(vector<int>& prices) {
         int n = prices.size();
-        int maxProfit = 0;
-        int buy_Price = prices[0];
+        int max_profit = 0;
+        int buy_prices = prices[0];
 
-        for(int i = 1;i<n ; i++)
+        for(int i = 1; i < n; i++)
         {
-            int curr_Profit = prices[i] - buy_Price;
-            if(curr_Profit > maxProfit)
+            int curr_profit = prices[i] - buy_prices;
+
+            if(curr_profit > max_profit)
             {
-                maxProfit = curr_Profit;
+                max_profit = curr_profit;
             }
 
-            if(prices[i] < buy_Price)
+            if(prices[i] < buy_prices)
             {
-                buy_Price = prices[i];
+                buy_prices = prices[i];
             }
         }
 
-        return maxProfit;
+        return max_profit;
     }
 };
