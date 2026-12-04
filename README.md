@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1865-finding-pairs-with-a-certain-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [1872-stone-game-viii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1882-process-tasks-using-servers) |
 | [2050-parallel-courses-iii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2050-parallel-courses-iii) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0594-longest-harmonious-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1865-finding-pairs-with-a-certain-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [2094-finding-3-digit-even-numbers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2094-finding-3-digit-even-numbers) |
 | [2747-count-zero-request-servers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -542,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1352-product-of-the-last-k-numbers) |
+| [1865-finding-pairs-with-a-certain-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 ## Data Stream
 |  |
 | ------- |
