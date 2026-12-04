@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 | [2747-count-zero-request-servers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2747-count-zero-request-servers) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1872-stone-game-viii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1927-sum-game) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2409-count-days-spent-together](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2409-count-days-spent-together) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3360-stone-removal-game](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3360-stone-removal-game) |
