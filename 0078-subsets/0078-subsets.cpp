@@ -10,7 +10,7 @@ public:
     subsequence(arr,index+1,n,ans,temp);
     //Included
     temp.push_back(arr[index]);
-    subsequence(arr,index+1,arr.size(),ans,temp);
+    subsequence(arr,index+1,arr.size(),ans,temp);  
     temp.pop_back();
 
 }
