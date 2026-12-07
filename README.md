@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1872-stone-game-viii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1872-stone-game-viii) |
 | [2050-parallel-courses-iii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2050-parallel-courses-iii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1202-smallest-string-with-swaps](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1202-smallest-string-with-swaps) |
 | [1927-sum-game](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1927-sum-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2409-count-days-spent-together) |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1927-sum-game](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1927-sum-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2567-minimum-score-by-changing-two-elements) |
