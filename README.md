@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0056-merge-intervals) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0062-unique-paths) |
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0189-rotate-array) |
@@ -460,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0042-trapping-rain-water) |
 | [0678-valid-parenthesis-string](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -569,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0042-trapping-rain-water) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Design
 |  |
