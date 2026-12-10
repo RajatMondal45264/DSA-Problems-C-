@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0064-minimum-path-sum) |
@@ -437,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0130-surrounded-regions) |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0054-spiral-matrix) |
 | [0415-add-strings](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0415-add-strings) |
 | [1006-clumsy-factorial](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1006-clumsy-factorial) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
