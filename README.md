@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0064-minimum-path-sum) |
+| [0074-search-a-2d-matrix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0088-merge-sorted-array) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0004-median-of-two-sorted-arrays) |
+| [0074-search-a-2d-matrix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0349-intersection-of-two-arrays) |
@@ -441,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0064-minimum-path-sum) |
+| [0074-search-a-2d-matrix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0835-image-overlap) |
