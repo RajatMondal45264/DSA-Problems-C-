@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
 | [3875-construct-uniform-parity-array-i](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3886-sum-of-sortable-integers) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2747-count-zero-request-servers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3886-sum-of-sortable-integers) |
 ## Counting
 |  |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
 | [3871-count-commas-in-range-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3875-construct-uniform-parity-array-i) |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
