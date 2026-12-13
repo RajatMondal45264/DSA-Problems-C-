@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2348-number-of-zero-filled-subarrays](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [2643-row-with-maximum-ones](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2643-row-with-maximum-ones) |
 | [2735-collecting-chocolates](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2735-collecting-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1254-number-of-closed-islands) |
+| [2643-row-with-maximum-ones](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2643-row-with-maximum-ones) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Linked List
 |  |
