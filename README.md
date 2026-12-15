@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [1872-stone-game-viii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1992-find-all-groups-of-farmland) |
 | [2050-parallel-courses-iii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2050-parallel-courses-iii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -465,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2643-row-with-maximum-ones](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2643-row-with-maximum-ones) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -548,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2360-longest-cycle-in-a-graph](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2360-longest-cycle-in-a-graph) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -566,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1992-find-all-groups-of-farmland) |
 | [2360-longest-cycle-in-a-graph](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2360-longest-cycle-in-a-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
