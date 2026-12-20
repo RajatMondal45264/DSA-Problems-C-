@@ -4,17 +4,24 @@ public:
         int n = nums.size();
         long long sum = 0;
 
-        for(int i = 0; i < n; i++)
-        {
-            int maxi = nums[i];
-            int mini = nums[i];
-            for(int j = i; j < n; j++)
-            {
-                maxi = max(maxi , nums[j]);
-                mini = min(mini , nums[j]);
+        int start = 0;
 
-                sum = sum + (maxi - mini);
+        while (start < n) {
+            int maxi = nums[start];
+            int mini = nums[start];
+
+            int end = start;
+
+            while (end < n) {
+                maxi = max(maxi, nums[end]);
+                mini = min(mini, nums[end]);
+
+                sum += maxi - mini;
+
+                end++;
             }
+
+            start++;
         }
 
         return sum;
