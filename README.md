@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0575-distribute-candies) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -365,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0115-distinct-subsequences) |
 | [0168-excel-sheet-column-title](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0171-excel-sheet-column-number) |
+| [0242-valid-anagram](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0344-reverse-string) |
 | [0415-add-strings](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0415-add-strings) |
