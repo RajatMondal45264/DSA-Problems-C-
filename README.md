@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0594-longest-harmonious-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1796-second-largest-digit-in-a-string](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/2094-finding-3-digit-even-numbers) |
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1143-longest-common-subsequence](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1143-longest-common-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RajatMondal45264/DSA-Problems-C-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
